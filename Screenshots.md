@@ -11,7 +11,7 @@
 <img width="925" height="268" alt="image" src="https://github.com/user-attachments/assets/816bff3f-0222-49ef-a7b5-33cee292a275" />
 
 # Screenshot #3:
-### Description: Countering Marven's answer and questioning what made decide to say this.
+### Description: Countering Marven's answer and questioning what made Marven decide to say this.
 ***
 
 <img width="919" height="249" alt="image" src="https://github.com/user-attachments/assets/779bdf78-73ef-42f5-934c-45e8d680a936" />
