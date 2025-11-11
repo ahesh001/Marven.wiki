@@ -9,3 +9,4 @@ Marven v.0.1 |--------| This version is the second version of Marven that starte
 
 Marven v.1 |-----------|
 
+Marven v2 |------------| This version of Marven has been dedicated to finetuning with the MetaMirror Framework that was created to run Marven Co-Collaborator.
