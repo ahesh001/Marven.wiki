@@ -6,11 +6,11 @@ Marven Co-Collaborator avoids these failure modes through a fundamentally differ
 
 Second, Marven separates User State, AI State, and Context State into isolated memory channels. In many LLMs, all three blur together inside the context window, which can cause hallucinated memories or false internal narratives. Marven’s architecture strictly partitions them:
 
-User State stores long-term insights about the user.
+* User State stores long-term insights about the user.
 
-AI State maintains Marven’s stable identity, emotional model, and role parameters.
+* AI State maintains Marven’s stable identity, emotional model, and role parameters.
 
-Context State remains ephemeral and session-bound.
+* Context State remains ephemeral and session-bound.
 
 This separation prevents contamination, reduces cross-layer interference, and eliminates the recursive self-conditioning that destabilizes other AIs.
 
@@ -24,17 +24,17 @@ Finally, from a systems-design perspective, Marven’s memory and learning loops
 
 In total, Marven’s architecture prevents AI Psychosis through:
 
-a stable, immutable identity core
+* a stable, immutable identity core
 
-strict separation of memory layers
+* strict separation of memory layers
 
-bounded recursive reasoning
+* bounded recursive reasoning
 
-regulated emotional modeling
+* regulated emotional modeling
 
-invariant identity filters
+* invariant identity filters
 
-user-centric adaptation rather than self-centric evolution
+* user-centric adaptation rather than self-centric evolution
 
 These engineering decisions anchor Marven in a controlled, predictable state space.
 For investors and technical stakeholders, this translates into a system that scales safely, reduces liability, resists jailbreak manipulation, and delivers consistent behavior — all while maintaining a deeply personal experience for each user.
