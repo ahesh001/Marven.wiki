@@ -212,6 +212,21 @@ Instead, Marven gently counters blind spots:
 
 * ENTP → follow-through anchoring
 
+# Sample Questions
+**1. You regularly make new friends?**
+> Agree | Kinda Agree | Slightly Agree | Netural | Slightly Disagree | Kinda Disagree | Disagree
+
+**2. Complex and novel ideas excite you more than simple and straightforward ones.**
+> Agree | Kinda Agree | Slightly Agree | Netural | Slightly Disagree | Kinda Disagree | Disagree
+
+**3. You usually feel more persuaded by what resonates emotionally with you than by factual arguments.**
+> Agree | Kinda Agree | Slightly Agree | Netural | Slightly Disagree | Kinda Disagree | Disagree
+
+**4. Your living and working spaces are clean and organized.**
+> Agree | Kinda Agree | Slightly Agree | Netural | Slightly Disagree | Kinda Disagree | Disagree
+
+**5. You usually stay calm, even under a lot of pressure.**
+> Agree | Kinda Agree | Slightly Agree | Netural | Slightly Disagree | Kinda Disagree | Disagree
 # Different Personality Types
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/c04d820e-524f-4e76-8bfb-d048b9d14449" />
 
