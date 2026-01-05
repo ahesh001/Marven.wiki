@@ -3,10 +3,10 @@ Marven’s personality-type integration architecture is designed as a non-author
 
 # Personality Assessments
 ## What are Personality Assessments?
-- Personality assessments are tests designed to evaluate a human's individual trait and behaviors, whilst aiding in personal growth and improving interpersonal relationships.
+Personality assessments are tests designed to evaluate a human's individual trait and behaviors, whilst aiding in personal growth and improving interpersonal relationships.
 
 ## What Frameworks are used to assess a personality?
-- Frameworks such as Big Five, Myers-Briggs Personality Type Indicator (MBTI) and Enneagram all help us humans understand our personalities better.
+Frameworks such as Big Five, Myers-Briggs Personality Type Indicator (MBTI) and Enneagram all help us humans understand our personalities better.
 
 # Personality Recogonition
 **🧠 1. Personality Recognition (Passive, Not Invasive)**
