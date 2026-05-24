@@ -11,6 +11,8 @@ Marven v.1 |-----------|
 
 Marven v2 |------------| This version of Marven has been dedicated to finetuning with the MetaMirror Framework that was created to run Marven Co-Collaborator.
 
+Marven v2.5 |--------------| This version is being built to capture the human likeness and movement and have it be repeated by an fully AI character that was used by Sora to create the facial features and in hopes of using this pre-designed character to fully move around within the compass of a users device on screen.
+
 # Marven Co-Collaborator Video Test(s)
 ### Marven Face To Face Test 3
 https://github.com/user-attachments/assets/2157836a-42f3-4072-ae9e-919b81336168
