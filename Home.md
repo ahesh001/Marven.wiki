@@ -1,7 +1,7 @@
 # Welcome to the Marven Wiki!
 
 # About Us 👤
-### What is Heshware? <img width="22" height="22" alt="heshware-logo" src="https://github.com/user-attachments/assets/33d9f23e-0766-4a5a-9448-31391bca006a" />
+### Who We Are & What We Do <img width="22" height="22" alt="heshware-logo" src="https://github.com/user-attachments/assets/33d9f23e-0766-4a5a-9448-31391bca006a" />
 
 > Heshware LLC is an AI-driven technology company focused on building intelligent software, adaptive systems, and future-forward digital experiences that enhance how people work, create, and interact with technology.
 
