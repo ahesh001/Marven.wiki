@@ -1,12 +1,34 @@
+# Marven Research
 
-# Overview:
-> In this Wiki we'll go over the Research done to create the Marven LLM and how we use it in Marven Co-Collaborator
+Marven is an active research project. This page distinguishes current code experiments from longer-term questions that still require implementation and evaluation.
 
-Down below are images of the Marven Co-Collaborator in action but several screens are broken down to show the usage of the video quality and where it breaks.
+## Active directions
 
-<img width="1540" height="684" alt="test7_event40_sheet" src="https://github.com/user-attachments/assets/edcd9d48-a65d-4fbc-b982-1ae84a12ef9e" />
-<img width="1320" height="1026" alt="test7_event25_sheet" src="https://github.com/user-attachments/assets/23920cfd-dd70-4d42-8b4f-f2e2b255ab2a" />
-<img width="1376" height="4500" alt="test7_selected_sheet" src="https://github.com/user-attachments/assets/076c530e-5a7c-4ba9-a1af-c26564d78d1a" />
+- **Governed memory:** consent, provenance, validity intervals, trust state, correction, supersession, and deletion propagation.
+- **Retrieval:** hybrid lexical/dense candidate generation, optional late-interaction reranking, and measurable relevance benchmarks.
+- **Evidence graphs:** bounded, typed links over canonical memory IDs without creating a second source of truth.
+- **Model orchestration:** replaceable local or optional cloud models behind Heshware-controlled policy and audit layers.
+- **Human-state signals:** cautious, contextual cues that adjust communication without diagnosis or fixed personality labels.
+- **Local performance:** latency, memory use, model quality, and graceful operation on consumer hardware.
+- **Voice and presence:** consent-aware local speech interaction and visual-presence experiments.
+- **Safety evaluation:** prompt injection, privacy leakage, contradiction handling, stale-memory rejection, abstention, and over-reliance risks.
 
-## Marven Contact Sheet
-<img width="720" height="1680" alt="marven_contact_sheet" src="https://github.com/user-attachments/assets/b263bead-82e9-44e9-b81a-d05994471689" />
+## Evaluation standard
+
+A research claim should identify the code or artifact tested, model and version, dataset or prompts, hardware, configuration, baseline, metric, date, and known limitations. Screenshots and single conversations are demonstrations, not evidence of general capability.
+
+## Archived visual-analysis sheets
+
+These images document an earlier visual prototype and where motion or video quality degraded. They are retained as research history and do not describe the current React, Flask, memory, or security architecture.
+
+<img width="1540" height="684" alt="Visual prototype event 40 contact sheet" src="https://github.com/user-attachments/assets/edcd9d48-a65d-4fbc-b982-1ae84a12ef9e" />
+
+<img width="1320" height="1026" alt="Visual prototype event 25 contact sheet" src="https://github.com/user-attachments/assets/23920cfd-dd70-4d42-8b4f-f2e2b255ab2a" />
+
+<img width="1376" height="4500" alt="Selected visual prototype frames" src="https://github.com/user-attachments/assets/076c530e-5a7c-4ba9-a1af-c26564d78d1a" />
+
+## Marven contact sheet
+
+<img width="720" height="1680" alt="Marven visual character contact sheet" src="https://github.com/user-attachments/assets/b263bead-82e9-44e9-b81a-d05994471689" />
+
+See the [README research roadmap](https://github.com/ahesh001/Marven/blob/main/README.md#research-roadmap) and submit substantial proposals through the repository's [Research or Architecture Proposal](https://github.com/ahesh001/Marven/issues/new/choose) form.
