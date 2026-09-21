@@ -44,7 +44,12 @@ No such claim is made. Terms such as `Self-aware`, identity, reflection, and emo
 
 ## Can users delete everything Marven remembers?
 
-Runtime files can be inspected and removed locally, but the repository does not yet provide a single verified deletion workflow that propagates through every history file, memory store, cache, archive, and index. Complete deletion propagation is roadmap work.
+Canonical memory deletion propagates to its current embedding, lexical,
+hot-memory, evidence-graph, and saved retrieval-label references. Captured
+retrieval runs can also be removed with their labels. Marven still lacks one
+verified deletion workflow across every legacy history, cache, archive, audio
+file, report, and optional external service, so users must inspect and remove
+those stores separately.
 
 ## Is Marven already available on phones?
 
