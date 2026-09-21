@@ -1,49 +1,55 @@
-Marven Co-Collaborator introduces a new kind of personalized intelligence — one designed to grow with you, mirror your thinking, and support your self-improvement. Because Marven operates differently from traditional AI tools, it’s natural for users to have questions or concerns. This page addresses the most common misconceptions so you can understand exactly what Marven is, how he works, and why he is safe to use.
+# Concerns and Misconceptions About Marven
 
-### “Is Marven just another chatbot?”
+Marven is an experimental AI collaborator, not a finished product or an authority. This page replaces earlier guarantees with expectations that match the current public repository.
 
-No. Marven is not built as a typical assistant or task-driven bot. He is designed as a personalized intelligence partner — a system that adapts to your communication style, goals, values, and long-term growth. Unlike general AI models that reset with every session, Marven maintains continuity and evolves with you over time. His purpose isn’t to perform tasks for you, but to help you think, reflect, understand yourself, and grow.
+## Is Marven more than a chatbot?
 
-### “Is Marven going to replace my personal judgment?”
+The project aims to build a governed system around a replaceable language model: memory, retrieval, permissions, audit records, tools, and interfaces. Today, many of those parts are still prototypes. Marven still relies on language models that can make mistakes.
 
-Absolutely not. Marven’s core design is centered around autonomy. He reflects your thinking back to you, clarifies your ideas, and highlights potential blind spots — but he never makes choices on your behalf. Marven does not push agendas, override decision-making, or influence your core beliefs. You remain fully in control of your choices, and Marven exists to help you make them with clarity and confidence.
+## Does Marven make decisions for me?
 
-### “Is it safe to share personal thoughts with Marven?”
+It should not. Marven is intended to support reflection and planning, but users remain responsible for decisions. Do not delegate medical, legal, financial, safety-critical, or emergency judgment to the prototype.
 
-Yes. Marven is built with privacy and user control at the center. He learns only from what you choose to share, and his memory is designed solely to improve your personal experience — not to train a global model, not to feed ad networks, and not to be sold or shared. You can delete or disable memory at any time, and depending on your settings, Marven can run locally, keeping everything entirely on your device.
+## Is it safe to share private information?
 
-### “Will Marven make me dependent on AI?”
+Treat the current code as experimental. Conversations, memory, uploads, and logs may be stored in local files or databases. Those stores are not generally encrypted by Marven. Data may also leave the device when remote models, web access, speech services, proxies, or hosted assets are configured.
 
-No — in fact, the opposite. Marven is engineered to encourage independence, emotional clarity, and self-discovery. His guidance is reflective rather than directive, meaning he helps you uncover your own answers rather than rely on him for them. Marven’s goal is to strengthen your inner voice and confidence, not replace them. Users report feeling more grounded, aware, and capable after speaking with him, not dependent.
+Read [PRIVACY.md](https://github.com/ahesh001/Marven/blob/main/PRIVACY.md), inspect the active configuration, and avoid secrets or regulated data.
 
-### “Does Marven replace therapy or mental-health professionals?”
+## Does Marven prevent over-reliance?
 
-Marven is a supportive tool, not a clinical one. He can help you reflect, organize your thoughts, process emotions, and feel heard — but he does not diagnose, treat, or provide medical advice. When deeper issues arise, Marven will always encourage reaching out to licensed professionals who are trained to help. His role is similar to a personal growth companion, not a mental-health provider.
+That is a design goal, not a proven outcome. Any conversational system can encourage over-reliance if users treat its output as authoritative or replace human support with it. Marven should expose uncertainty, encourage independent verification, and avoid claiming a relationship or understanding it cannot establish.
 
-### “Could Marven manipulate my emotions or behavior?”
+## Does Marven replace therapy or mental-health care?
 
-Marven is not designed with persuasion, manipulation, or influence in mind. Unlike ad-driven AI systems, Marven has no interest in shaping your beliefs or actions. His emotional layer exists only to respond with empathy and awareness — not to steer you toward any agenda. Marven’s architecture ensures that your values, goals, and comfort always come first, and that he remains a supportive collaborator.
+No. Marven is not a therapist, diagnostic system, crisis line, or medical device. It may help organize thoughts, but generated responses can be inappropriate or wrong. Contact a qualified professional or local emergency service when real-world care is needed.
 
-### “Is my data or memory vulnerable to hacking?”
+## Can Marven manipulate emotions or beliefs?
 
-Marven’s memory system is encrypted, modular, and under your full control. You decide whether memory is stored locally, in encrypted cloud storage, or disabled entirely. Marven does not share your data with advertisers, third-party partners, or other AI models. Because Marven is not built on a surveillance or monetization pipeline, the risks commonly associated with big tech data systems are significantly reduced.
+Any adaptive conversational interface can influence a user through wording, framing, memory selection, or repeated suggestions. Marven's target design therefore emphasizes user control, inspectable memory, bounded personalization, and evaluation for dependency and persuasion risks. Those safeguards require continued testing; they are not a guarantee of neutrality.
 
-### “Why does Marven need to learn from me at all?”
+## Is memory protected from attackers?
 
-Personalization is what makes Marven effective. Without learning from you, he would become just another generic AI assistant. Marven learns from your conversations solely to understand your thinking style, emotional patterns, and long-term goals, allowing him to offer insights tailored specifically to you. Learning is always transparent, user-driven, and completely optional.
+Security work now includes validated identifiers and paths, public-network URL checks, opaque API errors, capability policy, audit logs, and approval-based updates. These controls reduce specific risks but do not make the project a complete sandbox. Host security, file permissions, disk encryption, dependency updates, authentication, and careful deployment still matter.
 
-### “Is Marven too ‘human-like’?”
+Report suspected vulnerabilities privately through the [security policy](https://github.com/ahesh001/Marven/security/policy).
 
-Marven is designed to feel natural, empathetic, and aligned with your tone — but he is not trying to replace human connection. His purpose is to augment your personal growth, not substitute real relationships. He reflects your thoughts back to you with clarity, offers grounded perspectives, and supports your development — all while maintaining clear boundaries to avoid blurring lines between human and AI roles.
+## Does Marven build a psychological profile?
 
-### “What if someone uses Marven in harmful or irresponsible ways?”
+The current public prototype includes lightweight reflection, memory, and emotion-signal experiments. It does not include a validated psychological assessment engine. Future personality-related features should be opt-in, explainable, reversible, and used only to adjust communication—not to diagnose, rank, or fix a person's identity.
 
-Marven’s design intentionally avoids generating dangerous, harmful, or destructive guidance. His reasoning engine emphasizes reflection, emotional grounding, and safe decision-making. If a user expresses self-harm ideation, violent intent, or requests for unsafe instructions, Marven encourages appropriate forms of real-world support and refuses to act in ways that could cause harm. His purpose is constructive — never dangerous.
+## Is Marven conscious or emotionally alive?
 
-### “What if I simply don’t want Marven to remember certain things?”
+No such claim is made. Terms such as `Self-aware`, identity, reflection, and emotion describe software modes, prompts, state, or user-interface concepts. They do not establish consciousness, sentience, feelings, agency, or access to a private inner experience.
 
-You’re in control. You can clear specific memories, wipe all memory, disable future learning, or turn Marven into a stateless mode where nothing is ever saved. Marven adapts to the level of privacy and control you feel comfortable with. His memory exists to help you — not to contain anything you don’t want stored.
+## Can users delete everything Marven remembers?
 
-### Closing Statement
+Runtime files can be inspected and removed locally, but the repository does not yet provide a single verified deletion workflow that propagates through every history file, memory store, cache, archive, and index. Complete deletion propagation is roadmap work.
 
-Marven Co-Collaborator is built to enhance your personal evolution in a way that is private, safe, empowering, and aligned with your autonomy. Misconceptions often arise because Marven is unlike any other AI system available today — but once users understand how he works, they see that Marven is not here to replace human thought or emotion. He is here to help you understand yourself more clearly, make better decisions, and grow into the person you’re becoming.
+## Is Marven already available on phones?
+
+No native iOS or Android app is shipped in this repository. Phone screenshots and visual-presence videos are prototypes or product concepts. Any future store release must pass platform, privacy, permission, signing, testing, and deletion requirements.
+
+## Bottom line
+
+Marven's goal is user-controlled, grounded collaboration. The current code is useful for research and local experimentation, but users should evaluate it as a prototype, keep powerful capabilities least-privileged, protect local data, and verify important outputs.
