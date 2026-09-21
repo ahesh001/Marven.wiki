@@ -4,11 +4,22 @@ Marven's hardest problems are not just model quality. They involve building a tr
 
 ## Memory governance
 
-The current SQLite and file-backed experiments need a canonical schema with provenance, consent, validity, correction, supersession, migration, and deletion propagation. Retrieval relevance alone cannot determine whether a memory is true or appropriate to use.
+The canonical SQLite schema, owner scope, admission proposals, provenance,
+validity, trust, consent, visibility, supersession, migration, and rebuildable
+retrieval projections are implemented. The remaining challenge is hardening
+those prototype interfaces, unifying legacy stores, authenticating owner scope,
+and proving correction/deletion behavior across every optional integration.
+Retrieval relevance alone still cannot determine whether a memory is true or
+appropriate to use.
 
 ## Evaluation and hallucination control
 
-Marven needs repeatable tests for grounded answers, explicit uncertainty, stale-memory rejection, contradiction handling, privacy leakage, and tool misuse. A compelling conversation or screenshot is not a benchmark.
+Marven now has deterministic retrieval metrics, a graded-label workflow, and an
+isolated Graphiti comparison harness. It still needs a sufficiently large,
+reviewed label set and repeatable tests for grounded answers, explicit
+uncertainty, stale-memory rejection, contradiction handling, deletion,
+privacy leakage, and tool misuse. A compelling conversation or screenshot is
+not a benchmark.
 
 ## Local performance
 
