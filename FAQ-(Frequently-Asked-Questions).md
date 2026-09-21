@@ -2,7 +2,7 @@
 
 ## What is Marven?
 
-Marven is Heshware's local-first AI research project for long-term human–AI collaboration. The public repository combines local text and voice prototypes, a React interface, lightweight memory and reflection experiments, permissioned tools, and local model integrations.
+Marven is Heshware's local-first AI research project for long-term human–AI collaboration. The public repository combines local text and voice prototypes, a React interface, governed canonical-memory and retrieval experiments, permissioned tools, reflection research, and local model integrations.
 
 ## Is Marven a finished product?
 
@@ -26,13 +26,33 @@ The public repository does not include a hosted Marven telemetry service or a pi
 
 ## How does memory work today?
 
-The prototype includes file-backed chat history, a SQLite memory store, lightweight retrieval, MetaMirror-tagged entries, and reflection archives. These are experiments, not the final governed memory system. The target design adds explicit consent, provenance, validity, trust state, supersession, and deletion propagation.
+The prototype includes file-backed chat history plus an owner-scoped canonical
+SQLite store. Canonical records carry provenance, validity, trust, consent,
+visibility, lineage, supersession, and deletion state. Pending proposals stay
+out of retrieval until approved. Rebuildable embeddings, SQLite FTS5, reciprocal
+rank fusion, and a bounded typed evidence graph retrieve only eligible records.
+MetaMirror and some reflection/history stores remain separate experiments.
 
 Do not use the current prototype as the sole store for important or sensitive information. Inspect and back up local runtime data before changing versions.
 
 ## Can I delete or disable all memory?
 
-Some local data can be removed manually and some memory behavior is command- or configuration-driven, but the repository does not yet provide a complete, unified deletion interface with verified propagation across every store and index. Full user-controlled deletion is roadmap work and must be tested before a production claim is made.
+Canonical memory deletion now tombstones the source record and removes its
+embedding, lexical, hot-memory, graph, and saved retrieval-label references.
+Captured retrieval runs can also be deleted with their labels. The repository
+still does not provide one verified interface that deletes every legacy history,
+cache, reflection archive, audio file, report, and optional third-party graph,
+so a claim of complete account/data deletion would be premature.
+
+## What are retrieval labels and Graphiti?
+
+Retrieval labels are opt-in, correctable grades from `0` (irrelevant) to `3`
+(essential) attached to scoped search runs. They let Marven compare retrieval
+systems against the same reviewed evidence. Graphiti is an optional temporal
+context-graph framework being evaluated in an isolated harness; it is not a
+GNN, is not installed in Marven's runtime, and cannot write back to canonical
+memory. No performance win is claimed before the required labels are collected.
+See [[Retrieval Labels and Graphiti Evaluation]].
 
 ## Is memory encrypted?
 
