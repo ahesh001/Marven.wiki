@@ -17,6 +17,7 @@ Marven is Heshware's local-first AI research project for long-term human–AI co
 - [[Marven's Architecture]] — current components, target architecture, and trust boundaries
 - [[Prototypes]] — what is working now and what remains experimental
 - [[Research]] — active research directions and archived visual experiments
+- [[Retrieval Labels and Graphiti Evaluation]] — the deterministic baseline, label protocol, and isolated Graphiti decision gates
 - [[FAQ (Frequently Asked Questions)]] — factual answers about privacy, memory, models, mobile plans, and safety
 - [[Concerns & Misconceptions About Marven Co‐Collaborator]] — limitations and responsible expectations
 - [[How Does Marven Incorporate Different Users Personality Types]] — personalization research, not a diagnostic system
@@ -27,6 +28,7 @@ Marven is Heshware's local-first AI research project for long-term human–AI co
 - **Local-first, not local-only:** local execution is the default direction, but configured model, web, speech, proxy, and asset services can transmit data.
 - **The model is replaceable:** the orchestrator should own identity, memory eligibility, permissions, audit records, and tool execution.
 - **Memory must be governed:** durable context should be consented, sourced, reviewable, correctable, and deletable.
+- **Retrieval must be measured:** ranking and graph systems earn adoption through scoped labels, reproducible baselines, and safety gates.
 - **Human approval matters:** sensitive actions and system changes should be inspectable, reversible, and approval-gated.
 - **Claims must stay grounded:** Marven does not claim consciousness, mind-reading, emotional diagnosis, guaranteed truth, or clinical care.
 
