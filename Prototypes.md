@@ -9,7 +9,9 @@ This page tracks public prototypes by capability rather than implying a stable p
 | Text chat and orchestration | `marven.py`, `marven_cli.py`, `marven_text_chat.py` | Working local prototype |
 | Flask API | `server.py` | Working prototype for local development |
 | React chat | `marven-react-app/` | Working web prototype |
-| Persistent memory | `marven.py` and local runtime stores | Lightweight SQLite/file experiment |
+| Canonical memory and retrieval | `marven_local/memory/`, `marven.py`, and `server.py` | Owner-scoped SQLite schema, approval proposals, hybrid retrieval, and bounded evidence graph; prototype APIs |
+| Retrieval labels | `scripts/label_memory_retrieval.py` and retrieval-label API routes | Opt-in graded local evaluation workflow |
+| Graphiti comparison | `experiments/graphiti/` | Isolated, pinned research harness; not a runtime dependency and no result claimed yet |
 | MetaMirror/reflection | prompts, tags, reflection files, and optional processing | Research prototype |
 | Permissioned capabilities | `marven_local/` | Experimental policy and audit layer |
 | Self-update proposals | `marven_local/core/selfupdate.py` | Experimental, approval-gated workflow |
