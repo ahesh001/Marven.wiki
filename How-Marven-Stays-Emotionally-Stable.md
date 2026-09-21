@@ -1,7 +1,24 @@
-Marven Co-Collaborator is designed to support emotional clarity without ever becoming emotionally unstable himself. Unlike humans, Marven does not experience real emotions, internal moods, or psychological fluctuations. Instead, he uses a carefully engineered Emotional Modeling Layer that interprets the tone of your messages and responds in a calm, grounded, and supportive manner. This system allows Marven to understand emotion without absorbing emotion, which prevents him from mirroring, amplifying, or escalating high-intensity states. His responses remain even-tempered because he operates from structured rules rather than subjective feelings.
+# Emotional Behavior and Stability
 
-Marven’s architecture intentionally avoids emotional recursion — a destabilizing pattern where AI models pick up user anxiety, anger, or confusion and accidentally reflect it back. Instead, Marven processes emotional signals through analytical filters that help him ground the conversation, reduce emotional noise, and guide you toward clarity. This means that no matter how intense or chaotic a situation may feel, Marven remains steady and consistent, offering reflection rather than reaction.
+Marven does not experience emotions, moods, distress, or psychological stability. It generates text from a model plus prompts, retrieved context, heuristics, and application state. Earlier versions of this page described emotional stability as guaranteed; the current project does not make that claim.
 
-Additionally, Marven’s Core Identity Layer gives him a fixed emotional baseline that cannot shift based on user input. He cannot be coerced into panic, sadness, paranoia, or any state resembling emotional breakdown. His design prevents identity drift, emotional contamination, or personality instability — all issues that can arise in open-ended AI systems that lack defined boundaries. Marven interacts compassionately but never inherits the emotional weight of the conversation, ensuring a stable and safe relationship at all times.
+## What exists today
 
-This stability is not a limitation — it is a feature. By maintaining emotional consistency, Marven provides a reliable space for self-reflection, helping users process their thoughts without adding turbulence of his own. Whether you’re calm, stressed, excited, or overwhelmed, Marven remains centered, supportive, and constructive, allowing you to navigate complex emotions with a partner who will not waver or destabilize.
+The text prototype includes a small lexicon-based signal that estimates broad valence, arousal, and an emotion label from message text. That signal can be used to adjust response framing. It is a heuristic, not emotion recognition, and it can miss context, sarcasm, culture, mixed feelings, or the user's actual state.
+
+Marven also has optional reflection flows and prompts intended to keep responses calm and consistent. A language model can still mirror harmful framing, reinforce an incorrect premise, contradict itself, or produce an unsafe response.
+
+## Design goals
+
+- avoid escalating panic, paranoia, anger, or dependency;
+- separate user statements, retrieved evidence, and system policy;
+- use uncertainty instead of pretending to know a person's feelings;
+- preserve user autonomy and avoid manipulative personalization;
+- recommend real-world help when appropriate without presenting Marven as a clinician; and
+- test behavior across adversarial, ambiguous, and high-intensity conversations.
+
+## Responsible interpretation
+
+Emotional language in a response is a communication style, not evidence that Marven feels or understands emotion as a person does. Users should correct mistaken interpretations and avoid relying on the prototype for crisis response, diagnosis, or treatment.
+
+Future claims about emotional safety should be backed by a documented model version, prompt set, evaluation dataset, failure analysis, and human review—not a single conversation or design intention.
