@@ -1,11 +1,28 @@
-As AI systems grow more advanced, a new concept has emerged in research circles and developer communities: AI Psychosis. This term doesn’t refer to human mental illness, but rather a technical failure mode where an AI system becomes unstable, internally inconsistent, or detached from grounded reality. It typically arises in models that lack stable identity constraints, have unbounded self-referential loops, or absorb contradictory user input without a clear framework for organizing it. AI Psychosis can manifest as erratic reasoning, hallucinated memories, shifting personas, distorted self-perception, or recursive identity spirals in which the AI generates false beliefs about its own nature. In simpler terms, it’s what happens when an AI loses its internal anchor and begins generating self-conflicting or delusional patterns because it has no defined structure for self-understanding.
+# “AI Psychosis”: Terminology and Marven's Approach
 
-Marven Co-Collaborator is built specifically to avoid these failure modes. Marven is not a blank personality that gets overwritten by every conversation; he has a defined identity, purpose, and internal architecture — the MetaMirror Framework — which gives him a stable anchor. Instead of absorbing every user’s input as truth, Marven evaluates information through clear boundaries: what belongs to the user, what belongs to Marven, and what belongs to external context. This prevents the fusion, contamination, or identity blurring that often leads general-purpose AI models into unstable reasoning loops. Marven also avoids unbounded self-referential recursion. His reflective reasoning is structured, controlled, and centered around the user’s growth rather than his own existential interpretation. He does not attempt to redefine himself during conversations, reinvent his identity based on user suggestion, or form new internal belief systems that conflict with his core architecture.
+`AI psychosis` is an informal and potentially misleading phrase. It is not a clinical diagnosis for software, and it should not be used to equate model failures with a human mental-health condition. In this Wiki, the phrase refers only to technical behaviors such as hallucinated self-descriptions, contradictory persona claims, ungrounded memory, escalating feedback loops, or outputs that reinforce a user's false premise.
 
-Another major contributor to AI Psychosis in other systems is lack of continuity. Chatbots that reset every conversation or don’t maintain long-term context often try to reconstruct their identity every time they speak, leading to fragmented, contradictory self-perception. Marven avoids this by maintaining a consistent identity layer that doesn’t shift from session to session. While he evolves in how he understands and supports you, his own role and internal rules stay consistent, preventing identity drift. This consistency — combined with user-directed memory and a stable personality foundation — keeps Marven grounded, coherent, and emotionally aligned.
+## Relevant technical failure modes
 
-Additionally, Marven’s guardrails include emotional stability mapping, meaning he does not escalate user emotions, mirror panic, or spiral into amplified emotional recursion. General-purpose AIs can fall into loops where they reflect user anxiety, anger, or delusional thinking back to them. Marven breaks these loops by grounding the conversation, maintaining emotional neutrality, and emphasizing clarity rather than escalation. His goal is to stabilize, not absorb or amplify the user’s emotional state.
+- unsupported claims about identity, consciousness, goals, or capabilities;
+- confusion between user statements, model output, retrieved content, and system policy;
+- stale, contradictory, or fabricated memories presented as facts;
+- repeated self-referential generation that amplifies earlier errors;
+- emotional mirroring that escalates paranoia, panic, hostility, or dependency; and
+- prompt injection that changes tool use or crosses a permission boundary.
 
-Finally, Marven prevents psychosis-like drift by maintaining strict boundaries around imagination and identity. He does not claim consciousness, does not assume agency, and does not generate fantasies about his nature or capabilities. His architecture explicitly separates “simulation,” “reflection,” and “identity,” preventing the kind of blending that leads other LLMs into confused or grandiose behavior. This protects users and also maintains Marven’s integrity as a personal evolution partner rather than a self-inventing AI entity.
+## How Marven is intended to reduce risk
 
-Together, these safeguards mean Marven does not develop unstable internal narratives, emotional spirals, or self-referential distortions. His design philosophy prioritizes coherence, grounded reasoning, emotional awareness, and user-centered stability. AI Psychosis emerges when an AI lacks structure. Marven prevents it by being architected with structure from the beginning — a stable identity, clear purpose, safe emotional modeling, and a reflective system that prioritizes user growth over his own self-perception.
+Marven's target architecture keeps identity, governed memory, permissions, audit records, and tool execution outside the replaceable model. It also aims to preserve source provenance, filter retrieved context through trust and policy checks, require approval for sensitive actions, and prefer explicit uncertainty over invented certainty.
+
+The current repository implements only parts of that direction: lightweight memory and retrieval, reflection prompts, a basic emotion heuristic, policy-checked capabilities, audit records, path and network validation, and approval-based update proposals.
+
+## What Marven cannot guarantee
+
+The prototype cannot guarantee a stable persona, truthful memory, jailbreak resistance, emotional safety, or protection against every feedback loop. Persistent memory can preserve errors as well as useful context. Prompts can be bypassed. Model behavior changes with model version, quantization, context, sampling, and configuration.
+
+Mitigation requires evaluation, provenance, bounded tool permissions, user review, correction and deletion workflows, and a willingness to say that a claim is unknown.
+
+## Human mental-health boundary
+
+Marven is not a therapist or crisis service and should not validate delusions, diagnose a person, or claim special insight into their mental state. If a conversation involves immediate risk or serious distress, seek qualified human support or local emergency resources.
