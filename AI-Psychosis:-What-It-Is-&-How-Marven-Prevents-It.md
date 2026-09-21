@@ -15,7 +15,13 @@
 
 Marven's target architecture keeps identity, governed memory, permissions, audit records, and tool execution outside the replaceable model. It also aims to preserve source provenance, filter retrieved context through trust and policy checks, require approval for sensitive actions, and prefer explicit uncertainty over invented certainty.
 
-The current repository implements only parts of that direction: lightweight memory and retrieval, reflection prompts, a basic emotion heuristic, policy-checked capabilities, audit records, path and network validation, and approval-based update proposals.
+The current repository implements important parts of that direction: an
+owner-scoped canonical memory schema, approval-gated memory proposals,
+eligibility filters, deterministic hybrid retrieval and an evidence graph,
+reflection prompts, a basic emotion heuristic, policy-checked capabilities,
+audit records, path and network validation, and approval-based update
+proposals. Authentication, unified deletion across legacy stores, and broad
+behavioral evaluation remain incomplete.
 
 ## What Marven cannot guarantee
 
