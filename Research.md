@@ -5,8 +5,9 @@ Marven is an active research project. This page distinguishes current code exper
 ## Active directions
 
 - **Governed memory:** consent, provenance, validity intervals, trust state, correction, supersession, and deletion propagation.
-- **Retrieval:** hybrid lexical/dense candidate generation, optional late-interaction reranking, and measurable relevance benchmarks.
+- **Retrieval:** measure the implemented hybrid lexical/dense/graph baseline with opt-in graded relevance labels before adding late-interaction reranking.
 - **Evidence graphs:** bounded, typed links over canonical memory IDs without creating a second source of truth.
+- **Graphiti evaluation:** compare an isolated temporal context graph with the same owner-scoped judgments; never allow experimental extraction to write canonical memory.
 - **Model orchestration:** replaceable local or optional cloud models behind Heshware-controlled policy and audit layers.
 - **Human-state signals:** cautious, contextual cues that adjust communication without diagnosis or fixed personality labels.
 - **Local performance:** latency, memory use, model quality, and graceful operation on consumer hardware.
@@ -16,6 +17,12 @@ Marven is an active research project. This page distinguishes current code exper
 ## Evaluation standard
 
 A research claim should identify the code or artifact tested, model and version, dataset or prompts, hardware, configuration, baseline, metric, date, and known limitations. Screenshots and single conversations are demonstrations, not evidence of general capability.
+
+For the next memory evaluation phase, collect at least 50 labeled queries with
+at least 80% judgment coverage. Report Recall, MRR, NDCG, judged precision,
+latency, provenance failures, and deletion/isolation results. The Graphiti
+harness exists, but no comparative outcome is claimed before those inputs and
+services are available. See [[Retrieval Labels and Graphiti Evaluation]].
 
 ## Archived visual-analysis sheets
 
